@@ -1,0 +1,8 @@
+{
+  "name": "PocketLedger — Smart Budget & Savings",
+  "description": "Mobile-first personal finance app for multi-bank savings, cash and card payments without ATM duplication, fixed and daily recurring costs, visual progress charts, overspending alerts, and predictive AI financial guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

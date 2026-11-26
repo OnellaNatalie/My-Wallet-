@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft 3D Claymorphic Card & Tile Utilities */
+.clay-card {
+  box-shadow:
+    0 10px 26px -8px rgba(109, 91, 180, 0.14),
+    0 4px 10px -4px rgba(109, 91, 180, 0.08),
+    inset 0 2px 3px rgba(255, 255, 255, 0.9);
+}
+
+.dark .clay-card {
+  box-shadow:
+    0 14px 30px -10px rgba(4, 3, 12, 0.65),
+    0 4px 12px -4px rgba(10, 8, 26, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.clay-tile {
+  box-shadow:
+    0 8px 20px -6px rgba(109, 91, 180, 0.15),
+    inset 0 2px 4px rgba(255, 255, 255, 0.85);
+}
+
+.dark .clay-tile {
+  box-shadow:
+    0 10px 22px -8px rgba(4, 3, 12, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+}
+
+.clay-button {
+  box-shadow:
+    0 6px 14px -4px rgba(110, 86, 207, 0.35),
+    inset 0 2px 3px rgba(255, 255, 255, 0.4);
+}
+
+.dark .clay-button {
+  box-shadow:
+    0 8px 18px -4px rgba(124, 98, 224, 0.35),
+    inset 0 1px 2px rgba(255, 255, 255, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
